@@ -15,3 +15,5 @@ This repository contains my QA automation practice.
 - Regression Testing
 - Automation Testing
 - Manual Testing
+
+Testing GitHub webhook integration with Jenkins.
