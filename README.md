@@ -14,3 +14,4 @@ This repository contains my QA automation practice.
 - Functional Testing
 - Regression Testing
 - Automation Testing
+- Manual Testing
